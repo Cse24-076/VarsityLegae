@@ -1,0 +1,149 @@
+<resources>
+    <string name="app_name">Varsity Legae</string>
+
+    <!-- Accessibility -->
+    <string name="cd_filter">Filter</string>
+    <string name="cd_view_map">View Map</string>
+    <string name="cd_view_list">View List</string>
+    <string name="cd_add_property">Add Property</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_save">Save</string>
+    <string name="cd_unsave">Unsave</string>
+    <string name="cd_call">Call</string>
+    <string name="cd_email">Email</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_home_icon">Home Icon</string>
+    <string name="cd_profile_icon">Profile Icon</string>
+    <string name="cd_location_icon">Location Icon</string>
+    <string name="cd_property_image">Property Image</string>
+
+    <!-- Home Screen -->
+    <string name="search_placeholder">Search location, property&#8230;</string>
+    <string name="filters_title">Filters</string>
+    <string name="price_range_label">Price Range: BWP %1$d - BWP %2$d</string>
+    <string name="property_type_label">Property Type</string>
+    <string name="apply_filters">Apply Filters</string>
+    <string name="no_properties_match">No properties match your filters.</string>
+    <string name="no_properties_found">No properties found. Tap + to add one.</string>
+    <string name="clear_all_filters">Clear All Filters</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Property Detail -->
+    <string name="details_title">Details</string>
+    <string name="feature_bedroom">Bedroom</string>
+    <string name="feature_bathroom">Bathroom</string>
+    <string name="feature_wifi">Free Wifi</string>
+    <string name="feature_parking">Parking</string>
+    <string name="about_property">About this property</string>
+    <string name="location_title">Location</string>
+    <string name="open_in_maps">Open in Maps</string>
+    <string name="owner_info_title">Owner Information</string>
+    <string name="property_manager">Property Manager</string>
+    <string name="available_inquiries">Available for inquiries</string>
+    <string name="instant_contact">Instant Contact</string>
+    <string name="email_subject_inquiry">Inquiry about %1$s</string>
+    <string name="price_per_month">/month</string>
+    <string name="available_from">Available from: %1$s</string>
+    <string name="available_now">Available Now</string>
+    <string name="reserve_now">Reserve Now</string>
+    <string name="reservation_success">Reservation request sent successfully!</string>
+    <string name="pay_deposit">Pay Deposit (BWP %1$.2f)</string>
+    <string name="payment_secure_notice">Secure payment processed by DPO Pay Botswana</string>
+    <string name="processing_payment">Processing Payment&#8230;</string>
+    <string name="confirm_reservation">Confirm Reservation</string>
+
+    <!-- Auth Screens -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue searching for your perfect stay</string>
+    <string name="email_address">Email Address</string>
+    <string name="email_placeholder">example@student.com</string>
+    <string name="password_label">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register_now">Register Now</string>
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join our community and find the best student housing</string>
+    <string name="full_name">First Name</string>
+    <string name="surname">Surname</string>
+    <string name="school">School/University</string>
+    <string name="name_placeholder">John</string>
+    <string name="surname_placeholder">Doe</string>
+    <string name="school_placeholder">e.g. University of Botswana</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="error_invalid_credentials">Account doesn\'t exist.</string>
+
+    <!-- Add Property -->
+    <string name="list_property_title">List Your Property</string>
+    <string name="edit_property_title">Edit Property</string>
+    <string name="basic_info_section">Basic Information</string>
+    <string name="property_name_label">Property Name</string>
+    <string name="property_name_placeholder">e.g., Riverside Student Living</string>
+    <string name="address_label">Address</string>
+    <string name="address_placeholder">Street, Suburb, City</string>
+    <string name="cd_get_location">Get Current Location</string>
+    <string name="price_label">Price (per month)</string>
+    <string name="price_placeholder">BWP 0.00</string>
+    <string name="description_section">Description</string>
+    <string name="contact_info_section">Contact Information</string>
+    <string name="owner_phone_label">Owner Phone</string>
+    <string name="owner_phone_placeholder">71 234 567</string>
+    <string name="owner_email_label">Owner Email</string>
+    <string name="owner_email_placeholder">owner@example.com</string>
+    <string name="photos_section">Property Photos</string>
+    <string name="gallery_label">Gallery</string>
+    <string name="camera_label">Camera</string>
+    <string name="cd_remove_photo">Remove</string>
+    <string name="add_property_btn">Add Property</string>
+    <string name="update_property_btn">Update Property</string>
+
+    <!-- Map Screen -->
+    <string name="map_title">Property Map</string>
+    <string name="price_marker">BWP %1$.2f</string>
+
+    <!-- Property Types -->
+    <string name="type_room">Room</string>
+    <string name="type_flat">Flat</string>
+    <string name="type_house">House</string>
+    <string name="type_other">Other</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="cancel">Cancel</string>
+    <string name="student_user_fallback">Student User</string>
+    <string name="not_signed_in">Not signed in</string>
+    <string name="cloud_sync_title">Cloud Sync</string>
+    <string name="offline_data_pending">Offline data pending</string>
+    <string name="up_to_date">Up to date</string>
+    <string name="sync_now_btn">Sync Now</string>
+    <string name="listings_waiting">%1$d listing%2$s waiting to upload</string>
+    <string name="account_settings_section">Account Settings</string>
+    <string name="saved_properties_label">Saved Properties</string>
+    <string name="saved_properties_subtitle">View your bookmarked stays</string>
+    <string name="my_listings_label">My Listings</string>
+    <string name="my_listings_subtitle">Manage properties you\'ve added</string>
+    <string name="app_settings_label">App Settings</string>
+    <string name="app_settings_subtitle">Notifications and security</string>
+    <string name="logout_label">Logout</string>
+    <string name="logout_subtitle">Sign out of your account</string>
+    <string name="app_version">Varsity Legae v1.0.4</string>
+    <string name="cd_edit_profile">Edit Profile</string>
+
+    <!-- My Listings Screen -->
+    <string name="my_listings_title">My Listings</string>
+    <string name="no_listings_found">You haven\'t listed any properties yet.</string>
+    <string name="delete_listing_title">Delete Listing</string>
+    <string name="delete_listing_confirm">Are you sure you want to delete this property listing?</string>
+    <string name="delete_btn">Delete</string>
+    <string name="cd_retry_sync">Retry Sync</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+
+    <!-- Saved Properties Screen -->
+    <string name="saved_properties_title">Saved Properties</string>
+    <string name="no_saved_found">No saved properties yet.</string>
+</resources>
